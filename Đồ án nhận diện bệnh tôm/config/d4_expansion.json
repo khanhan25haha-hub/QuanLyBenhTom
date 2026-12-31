@@ -1,0 +1,52 @@
+{
+  "name_vi": "D4 mở rộng — dữ liệu nhiều nguồn về bệnh tôm",
+  "created_on": "2026-11-29",
+  "merge_scope": "D4 only",
+  "protected_original_datasets": {
+    "shrimp_disease_image_bd": "d99aa424914cd137b6ee4ecd437a75394560a2d1d600035c84cc24a5c7435c21",
+    "tiger_shrimp_bd": "3c756ca9e419cd582431fa2729a531b81ca3e7681ef5cdfdc53b18f754bbfea8",
+    "shrimp_web_curated": "4a12d14bc69229be257cbd9c4879caf5eec48b2e083a9b4cd3c47f68e29a58e9"
+  },
+  "original_D4": "whiteleg_external",
+  "original_D4_kept_for_reproducibility": true,
+  "target_models": [
+    "resnet18",
+    "efficientnet_b0",
+    "densenet121",
+    "vgg16_bn",
+    "dinov2_linear_probe"
+  ],
+  "target_diseases": [
+    "AHPND",
+    "BG",
+    "BMN",
+    "DIV1",
+    "EHP",
+    "FOULING",
+    "HPV",
+    "IHHNV",
+    "IMNV",
+    "MBV",
+    "NHP",
+    "RED_BODY",
+    "RMS",
+    "TSV",
+    "VIBRIO",
+    "WFS",
+    "WSSV",
+    "YHV1"
+  ],
+  "sample_fields": [
+    "source_url",
+    "original_label",
+    "canonical_label",
+    "species",
+    "image_type",
+    "sha256",
+    "perceptual_group",
+    "split",
+    "label_evidence"
+  ],
+  "split_policy": "Group exact/near duplicates before splitting. Never train on validation/test images or derivatives. Keep source identities. No clinical confirmation inferred from a source label.",
+  "activation_policy": "Only classes actually trained and evaluated may appear in probabilities. Unknown species never relabeled as confirmed species. Microscopy and whole-body image inputs remain distinct."
+}

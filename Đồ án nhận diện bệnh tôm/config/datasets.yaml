@@ -1,0 +1,29 @@
+datasets:
+  whiteleg_external:
+    title: "D2 · Tôm thẻ — Deteksi Penyakit Udang Vanname (v5)"
+    source_url: "https://universe.roboflow.com/tes-rcphs/deteksi-penyakit-udang-vanname/dataset/5"
+    license: "CC BY 4.0 theo README trong ZIP"
+    status: "experimental_source_labels_not_clinically_validated"
+    notes: "Bộ tôm thẻ được chuẩn hóa từ bản export v5 và có 202 ảnh từ 198 nhóm, chia train 141 / validation 31 / test 30, nhãn khỏe/IMNV/TSV/WSSV theo nguồn tôm thẻ. Sử dụng riêng, loại nguồn nhiều nhãn và gần trùng đã phát hiện với các bộ tham chiếu. Chưa xác minh loài và tác nhân theo từng ảnh; chưa train thêm bệnh mới từ vùng ứng viên. Không dùng làm bằng chứng chẩn đoán."
+  shrimp_disease_image_bd:
+    title: "ShrimpDiseaseImageBD"
+    source_url: "https://data.mendeley.com/datasets/jhrtdj9txm/3"
+    doi: "10.17632/jhrtdj9txm.3"
+    license: "CC BY 4.0"
+    status: "published_dataset"
+    notes: "1,149 ảnh gốc; lớp Healthy, BG, WSSV, BG_WSSV; thu thập tại trại/địa điểm ở Bangladesh, có giám sát chuyên gia."
+
+  tiger_shrimp_bd:
+    title: "TigerShrimpBD"
+    source_url: "https://data.mendeley.com/datasets/9dj4sk5d55/1"
+    doi: "10.17632/9dj4sk5d55.1"
+    license: "CC BY 4.0"
+    status: "published_dataset_downloaded_and_audited"
+    notes: "CC BY 4.0. 3,574 ảnh trong nhánh Augmented (Healthy 846, Black Gill 854, Yellow Head 896, WSSV 978); 1,001 ảnh Original được ghi manifest riêng. D1 sau audit còn 3,557 ảnh duy nhất, với 16 ảnh thuộc hai nhóm near-duplicate khác nhãn và 1 exact duplicate loại khỏi split."
+
+  shrimp_web_curated:
+    title: "D3 — dấu hiệu đốm trắng (Prawn and WSSV)"
+    source_url: "https://universe.roboflow.com/prawn-detection/merged-prawn-and-wssv"
+    license: "CC BY 4.0 theo Roboflow và README.dataset.txt trong ZIP"
+    status: "trained_weak_label_dataset"
+    notes: "789 ảnh COCO có nhãn prawn/white_spot; 65 ảnh thiếu/không có nhãn phù hợp hoặc có tên bệnh nhưng không đánh dấu đốm trắng đã loại. D3 dùng hai nhãn Không đánh dấu đốm trắng/Có đánh dấu đốm trắng. Nhãn là dấu hiệu nhìn thấy, không phải xét nghiệm xác nhận WSSV; không có xác nhận loài cho từng ảnh."

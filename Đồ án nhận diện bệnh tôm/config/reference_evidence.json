@@ -1,0 +1,511 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-11-30",
+  "policy": "Nguồn có thật không bảo đảm dự đoán đúng. Chỉ số mô hình, nhãn nguồn và xác nhận tác nhân là các loại bằng chứng khác nhau.",
+  "sources": [
+    {
+      "id": "WSSV",
+      "codes": [
+        "WSSV"
+      ],
+      "species": [
+        "tiger",
+        "whiteleg"
+      ],
+      "url": "https://www.woah.org/fileadmin/Home/eng/Health_standards/aahm/current/2.2.09_WSSV.pdf#page=3",
+      "title": "WOAH Aquatic Manual 2023 · Infection with white spot syndrome virus",
+      "location": "Mục 2.3.2–2.3.3, trang PDF 3; tiêu chí xác nhận tại mục 6.",
+      "supports": "Mô tả đốm trắng trên vỏ và biến đổi đỏ/hồng; cũng nêu đốm trắng có thể do môi trường hoặc vi khuẩn.",
+      "limitation": "Đốm trắng và màu đỏ không đủ xác nhận WSSV; có tôm nhiễm không hiện đốm.",
+      "kind": "Tài liệu bệnh học",
+      "content_reviewed": true,
+      "reviewed_on": "2026-11-30",
+      "review_method": "Đọc nội dung tại nguồn gốc và đối chiếu mục/trang; không suy từ HTTP 200.",
+      "confirms_uploaded_image": false,
+      "grants_training_rights": false
+    },
+    {
+      "id": "RED_BODY",
+      "codes": [
+        "RED_BODY"
+      ],
+      "species": [
+        "tiger",
+        "whiteleg"
+      ],
+      "url": "https://www.woah.org/fileadmin/Home/eng/Health_standards/aahm/current/2.2.09_WSSV.pdf#page=3",
+      "title": "WOAH Aquatic Manual 2023 · WSSV: biến đổi màu sắc",
+      "location": "Mục 2.3.2, trang PDF 3.",
+      "supports": "Đỏ/hồng được mô tả ở đàn có bệnh WSSV.",
+      "limitation": "Chỉ minh chứng một tình huống có đỏ thân, không chứng minh mọi tôm đỏ đều bị WSSV hoặc tạo một bệnh mới.",
+      "kind": "Đối chiếu dấu hiệu không đặc hiệu",
+      "content_reviewed": true,
+      "reviewed_on": "2026-11-30",
+      "review_method": "Đọc nội dung tại nguồn gốc và đối chiếu mục/trang; không suy từ HTTP 200.",
+      "confirms_uploaded_image": false,
+      "grants_training_rights": false
+    },
+    {
+      "id": "TSV",
+      "codes": [
+        "TSV"
+      ],
+      "species": [
+        "whiteleg"
+      ],
+      "url": "https://www.woah.org/fileadmin/Home/eng/Health_standards/aahm/current/2.2.08_TS.pdf#page=3",
+      "title": "WOAH Aquatic Manual 2023 · Infection with Taura syndrome virus",
+      "location": "Loài: mục 2.2.1, trang 2; dấu hiệu: mục 2.3.2, trang 3; xét nghiệm: mục 4–6.",
+      "supports": "Có tôm thẻ trong loài cảm nhiễm; mô tả biểu hiện và cách chẩn đoán TSV.",
+      "limitation": "Chẩn đoán bằng dấu hiệu chỉ mang tính nghi ngờ; màu đuôi không xác nhận tác nhân.",
+      "kind": "Tài liệu bệnh học",
+      "content_reviewed": true,
+      "reviewed_on": "2026-11-30",
+      "review_method": "Đọc nội dung tại nguồn gốc và đối chiếu mục/trang; không suy từ HTTP 200.",
+      "confirms_uploaded_image": false,
+      "grants_training_rights": false
+    },
+    {
+      "id": "IMNV",
+      "codes": [
+        "IMNV"
+      ],
+      "species": [
+        "whiteleg"
+      ],
+      "url": "https://www.woah.org/fileadmin/Home/eng/Health_standards/aahm/current/2.2.05_IMN.pdf#page=2",
+      "title": "WOAH Aquatic Manual 2023 · Infection with infectious myonecrosis virus",
+      "location": "Mục 2.2.1, trang 1; mục 2.3.2–2.3.3, trang 2; mục 6, trang 9–10.",
+      "supports": "Ghi nhận tôm thẻ và mô tả cơ bụng/đuôi trắng đục, hoại tử cơ.",
+      "limitation": "Cơ trắng đục có thể do nguyên nhân khác; không thay thế xét nghiệm IMNV.",
+      "kind": "Tài liệu bệnh học",
+      "content_reviewed": true,
+      "reviewed_on": "2026-11-30",
+      "review_method": "Đọc nội dung tại nguồn gốc và đối chiếu mục/trang; không suy từ HTTP 200.",
+      "confirms_uploaded_image": false,
+      "grants_training_rights": false
+    },
+    {
+      "id": "AHPND",
+      "codes": [
+        "AHPND"
+      ],
+      "species": [
+        "tiger",
+        "whiteleg"
+      ],
+      "url": "https://www.woah.org/fileadmin/Home/eng/Health_standards/aahm/current/2.2.01_AHPND.pdf#page=2",
+      "title": "WOAH Aquatic Manual 2023 · Acute hepatopancreatic necrosis disease",
+      "location": "Loài: mục 2.2.1, trang 1; dấu hiệu/đại thể: mục 2.3.2–2.3.3, trang 2.",
+      "supports": "Nêu tôm sú và tôm thẻ; mô tả gan tụy nhạt/teo, ruột ít thức ăn và tác nhân mang yếu tố độc lực PirA/PirB.",
+      "limitation": "Không đồng nhất mọi Vibrio, gan tụy nhạt hoặc chết sớm với AHPND; cần mô bệnh học/xét nghiệm phù hợp.",
+      "kind": "Tài liệu bệnh học",
+      "content_reviewed": true,
+      "reviewed_on": "2026-11-30",
+      "review_method": "Đọc nội dung tại nguồn gốc và đối chiếu mục/trang; không suy từ HTTP 200.",
+      "confirms_uploaded_image": false,
+      "grants_training_rights": false
+    },
+    {
+      "id": "EHP",
+      "codes": [
+        "EHP"
+      ],
+      "species": [
+        "tiger",
+        "whiteleg"
+      ],
+      "url": "https://www.woah.org/app/uploads/2022/11/a-woah-ehp-disease-card-sept-2025.pdf#page=2",
+      "title": "WOAH · Infection with Enterocytozoon hepatopenaei (nội dung ghi cập nhật 30/09/2024)",
+      "location": "Loài: mục 3.1, trang 1; quan sát đại thể và mô học: mục 5.2–5.3, trang 2.",
+      "supports": "Có cả hai loài; dấu hiệu ngoài thường không rõ, có thể chậm lớn; mô tả tổn thương cần kính hiển vi.",
+      "limitation": "Tên tệp có 2025 nhưng ngày trong tài liệu là 30/09/2024. Không suy EHP từ ảnh ngoài hoặc phân trắng đơn lẻ.",
+      "kind": "Tài liệu bệnh học",
+      "content_reviewed": true,
+      "reviewed_on": "2026-11-30",
+      "review_method": "Đọc nội dung tại nguồn gốc và đối chiếu mục/trang; không suy từ HTTP 200.",
+      "confirms_uploaded_image": false,
+      "grants_training_rights": false
+    },
+    {
+      "id": "IHHNV",
+      "codes": [
+        "IHHNV"
+      ],
+      "species": [
+        "tiger",
+        "whiteleg"
+      ],
+      "url": "https://www.woah.org/fileadmin/Home/eng/Health_standards/aahc/current/chapitre_ihhn.pdf#page=1",
+      "title": "WOAH Aquatic Animal Health Code 2024 · Infection with IHHNV",
+      "location": "Điều 9.5.1–9.5.2, trang PDF 1 (phiên bản ghi trong PDF).",
+      "supports": "Xác định tác nhân và liệt kê tôm sú, tôm thẻ trong phạm vi loài cảm nhiễm.",
+      "limitation": "Đây là bộ luật về phạm vi loài và kiểm soát bệnh; không phải bằng chứng định vị tổn thương trên ảnh.",
+      "kind": "Tác nhân và phạm vi loài",
+      "content_reviewed": true,
+      "reviewed_on": "2026-11-30",
+      "review_method": "Đọc nội dung tại nguồn gốc và đối chiếu mục/trang; không suy từ HTTP 200.",
+      "confirms_uploaded_image": false,
+      "grants_training_rights": false
+    },
+    {
+      "id": "YHV1",
+      "codes": [
+        "YHV1"
+      ],
+      "species": [
+        "tiger",
+        "whiteleg"
+      ],
+      "url": "https://www.woah.org/fileadmin/Home/eng/Health_standards/aahm/current/2.2.10._Yellowhead_genotype1.pdf#page=3",
+      "title": "WOAH Aquatic Manual 2024 · Infection with yellow head virus genotype 1",
+      "location": "Loài: mục 2.2.1, trang 2; dấu hiệu: mục 2.3.2–2.3.3, trang 3; xác nhận: mục 6.",
+      "supports": "Có tôm sú và tôm thẻ; mô tả vùng đầu ngực nhạt/vàng và cảnh báo dấu hiệu đại thể không đáng tin để định bệnh.",
+      "limitation": "Không thể khẳng định đầu vàng chỉ từ màu đầu hoặc ép nhãn ảnh do người dùng cung cấp.",
+      "kind": "Tài liệu bệnh học",
+      "content_reviewed": true,
+      "reviewed_on": "2026-11-30",
+      "review_method": "Đọc nội dung tại nguồn gốc và đối chiếu mục/trang; không suy từ HTTP 200.",
+      "confirms_uploaded_image": false,
+      "grants_training_rights": false
+    },
+    {
+      "id": "DIV1",
+      "codes": [
+        "DIV1"
+      ],
+      "species": [
+        "whiteleg"
+      ],
+      "url": "https://www.woah.org/fileadmin/Home/eng/Health_standards/aahc/current/chapitre_decapod_iridescent.pdf#page=1",
+      "title": "WOAH Aquatic Animal Health Code 2024 · Infection with decapod iridescent virus 1",
+      "location": "Điều 9.3.1–9.3.2 và bảng loài, trang PDF 1.",
+      "supports": "Xác định DIV1 và liệt kê Penaeus vannamei trong bảng loài.",
+      "limitation": "Chương này không cung cấp tiêu chí phân loại ảnh; không dùng màu thân để xác nhận DIV1.",
+      "kind": "Tác nhân và phạm vi loài",
+      "content_reviewed": true,
+      "reviewed_on": "2026-11-30",
+      "review_method": "Đọc nội dung tại nguồn gốc và đối chiếu mục/trang; không suy từ HTTP 200.",
+      "confirms_uploaded_image": false,
+      "grants_training_rights": false
+    },
+    {
+      "id": "NHP",
+      "codes": [
+        "NHP"
+      ],
+      "species": [
+        "whiteleg"
+      ],
+      "url": "https://library.enaca.org/Health/FieldGuide/html/cb001nhp.htm",
+      "title": "NACA · Aquatic Animal Diseases Significant to Asia–Pacific: Necrotising hepatopancreatitis",
+      "location": "Chú thích hai ảnh đầu trang và mục dấu hiệu/chẩn đoán phân biệt.",
+      "supports": "Ảnh ghi rõ P. vannamei, vùng gốc chân bơi sẫm và gan tụy giảm kích thước; ảnh D. V. Lightner.",
+      "limitation": "Dấu hiệu tương tự có nhiều nguyên nhân; chỉ tài liệu nguồn xác nhận bối cảnh ảnh đó, không xác nhận ảnh tải lên.",
+      "kind": "Ảnh và chú thích tại nguồn",
+      "content_reviewed": true,
+      "reviewed_on": "2026-11-30",
+      "review_method": "Đọc nội dung tại nguồn gốc và đối chiếu mục/trang; không suy từ HTTP 200.",
+      "confirms_uploaded_image": false,
+      "grants_training_rights": false
+    },
+    {
+      "id": "VIBRIO",
+      "codes": [
+        "VIBRIO"
+      ],
+      "species": [
+        "tiger",
+        "whiteleg"
+      ],
+      "url": "https://www.ciba.res.in/wp-content/uploads/2019/04/2017-Field-guide-for-diagnosis-prevention-and-control-of-diseases-of-shrimp-and-finfish-in-brackishwater-aquaculture.pdf#page=24",
+      "title": "ICAR-CIBA 2017 · Field guide: Vibriosis",
+      "location": "Trang PDF 24–25; mục Vibriosis và How is vibriosis diagnosed?",
+      "supports": "Nêu cả tôm sú/tôm thẻ, các biểu hiện không đặc hiệu và phương pháp kiểm tra vi khuẩn.",
+      "limitation": "Không chọn kháng sinh hoặc liều từ ảnh. Tài liệu lịch sử 2017 không thay quy định thuốc hiện hành.",
+      "kind": "Tài liệu bệnh học",
+      "content_reviewed": true,
+      "reviewed_on": "2026-11-30",
+      "review_method": "Đọc nội dung tại nguồn gốc và đối chiếu mục/trang; không suy từ HTTP 200.",
+      "confirms_uploaded_image": false,
+      "grants_training_rights": false
+    },
+    {
+      "id": "WFS",
+      "codes": [
+        "WFS"
+      ],
+      "species": [
+        "tiger",
+        "whiteleg"
+      ],
+      "url": "https://www.ciba.res.in/wp-content/uploads/2019/04/2017-Field-guide-for-diagnosis-prevention-and-control-of-diseases-of-shrimp-and-finfish-in-brackishwater-aquaculture.pdf#page=20",
+      "title": "ICAR-CIBA 2017 · Field guide: White faeces syndrome",
+      "location": "Trang PDF 20, mục White faeces syndrome và Hình 9.",
+      "supports": "Ghi nhận hai loài, dải phân trắng trên nước và biến đổi ruột; mô tả hội chứng.",
+      "limitation": "Hội chứng không tương đương một tác nhân duy nhất hoặc bằng chứng EHP.",
+      "kind": "Tài liệu bệnh học",
+      "content_reviewed": true,
+      "reviewed_on": "2026-11-30",
+      "review_method": "Đọc nội dung tại nguồn gốc và đối chiếu mục/trang; không suy từ HTTP 200.",
+      "confirms_uploaded_image": false,
+      "grants_training_rights": false
+    },
+    {
+      "id": "BG",
+      "codes": [
+        "BG"
+      ],
+      "species": [
+        "tiger",
+        "whiteleg"
+      ],
+      "url": "https://www.ciba.res.in/wp-content/uploads/2019/04/2017-Field-guide-for-diagnosis-prevention-and-control-of-diseases-of-shrimp-and-finfish-in-brackishwater-aquaculture.pdf#page=25",
+      "title": "ICAR-CIBA 2017 · Field guide: Black gill disease",
+      "location": "Trang PDF 25, mục Black gill disease; Hình 11 ghi P. vannamei.",
+      "supports": "Mô tả mang nâu/đen và các nguyên nhân sinh học, môi trường; ảnh trong mục là tôm thẻ.",
+      "limitation": "Chỉ đối chiếu dấu hiệu chung khi xem tôm sú; không đổi ảnh tôm thẻ thành tôm sú và không suy tác nhân từ màu mang.",
+      "kind": "Đối chiếu dấu hiệu không đặc hiệu",
+      "content_reviewed": true,
+      "reviewed_on": "2026-11-30",
+      "review_method": "Đọc nội dung tại nguồn gốc và đối chiếu mục/trang; không suy từ HTTP 200.",
+      "confirms_uploaded_image": false,
+      "grants_training_rights": false
+    },
+    {
+      "id": "RMS",
+      "codes": [
+        "RMS"
+      ],
+      "species": [
+        "whiteleg"
+      ],
+      "url": "https://www.ciba.res.in/wp-content/uploads/2019/04/2017-Field-guide-for-diagnosis-prevention-and-control-of-diseases-of-shrimp-and-finfish-in-brackishwater-aquaculture.pdf#page=21",
+      "title": "ICAR-CIBA 2017 · Field guide: Running Mortality Syndrome",
+      "location": "Trang PDF 21–23, mục RMS và Hình 10a–b.",
+      "supports": "Mô tả chết mức thấp kéo dài ở ao tôm thẻ, cần thông tin theo thời gian.",
+      "limitation": "Ảnh đơn không thể chứng minh hội chứng chết kéo dài; tài liệu không thiết lập một tác nhân duy nhất.",
+      "kind": "Tài liệu về hội chứng",
+      "content_reviewed": true,
+      "reviewed_on": "2026-11-30",
+      "review_method": "Đọc nội dung tại nguồn gốc và đối chiếu mục/trang; không suy từ HTTP 200.",
+      "confirms_uploaded_image": false,
+      "grants_training_rights": false
+    },
+    {
+      "id": "FOULING",
+      "codes": [
+        "FOULING"
+      ],
+      "species": [
+        "tiger"
+      ],
+      "url": "https://www.ciba.res.in/wp-content/uploads/2019/04/2017-Field-guide-for-diagnosis-prevention-and-control-of-diseases-of-shrimp-and-finfish-in-brackishwater-aquaculture.pdf#page=26",
+      "title": "ICAR-CIBA 2017 · Field guide: Protozoan fouling",
+      "location": "Trang PDF 26, mục Protozoan fouling.",
+      "supports": "Mô tả sinh vật bám dạng lông trên tôm và ảnh/mô tả kiểm tra bằng kính.",
+      "limitation": "Mảng bám không định danh được sinh vật từ ảnh thường; cần soi mẫu và đánh giá mang/nước.",
+      "kind": "Tài liệu bệnh học",
+      "content_reviewed": true,
+      "reviewed_on": "2026-11-30",
+      "review_method": "Đọc nội dung tại nguồn gốc và đối chiếu mục/trang; không suy từ HTTP 200.",
+      "confirms_uploaded_image": false,
+      "grants_training_rights": false
+    },
+    {
+      "id": "MBV",
+      "codes": [
+        "MBV"
+      ],
+      "species": [
+        "tiger"
+      ],
+      "url": "https://www.fao.org/fishery/docs/DOCUMENT/aquaculture/CulturedSpecies/file/en/en_gianttigerprawn.htm",
+      "title": "FAO 2009 · Penaeus monodon (Kongkeo): Diseases and control measures",
+      "location": "Bảng Diseases and control measures, hàng Nuclear Polyhedrosis Baculoviroses / MBV.",
+      "supports": "Mô tả MBV trên tôm sú, giảm ăn/chậm lớn và tổn thương liên quan gan tụy.",
+      "limitation": "Giảm ăn/chậm lớn không đặc hiệu. Nội dung điều trị lịch sử không tự áp dụng làm đơn thuốc.",
+      "kind": "Tài liệu bệnh học",
+      "content_reviewed": true,
+      "reviewed_on": "2026-11-30",
+      "review_method": "Đọc nội dung tại nguồn gốc và đối chiếu mục/trang; không suy từ HTTP 200.",
+      "confirms_uploaded_image": false,
+      "grants_training_rights": false
+    },
+    {
+      "id": "HPV",
+      "codes": [
+        "HPV"
+      ],
+      "species": [
+        "tiger"
+      ],
+      "url": "https://www.cefas.co.uk/data-and-publications/registry-of-aquatic-pathology/view-record/?id=865",
+      "title": "Cefas Registry of Aquatic Pathology · Record 865: MBV and HPV",
+      "location": "Host species; Disease/condition; Significance; Lesion. Hồ sơ ghi ngày 29/10/2007.",
+      "supports": "Hồ sơ tôm sú, mô gan tụy và thể vùi MBV/HPV; nguồn phân biệt hai tác nhân.",
+      "limitation": "Vi ảnh mô học khác ảnh toàn thân; không suy HPV chỉ từ chậm lớn.",
+      "kind": "Hồ sơ bệnh học và vi ảnh",
+      "content_reviewed": true,
+      "reviewed_on": "2026-11-30",
+      "review_method": "Đọc nội dung tại nguồn gốc và đối chiếu mục/trang; không suy từ HTTP 200.",
+      "confirms_uploaded_image": false,
+      "grants_training_rights": false
+    },
+    {
+      "id": "BMN_tiger",
+      "codes": [
+        "BMN"
+      ],
+      "species": [
+        "tiger"
+      ],
+      "url": "https://www.fao.org/fishery/docs/DOCUMENT/aquaculture/CulturedSpecies/file/en/en_gianttigerprawn.htm",
+      "title": "FAO 2009 · Penaeus monodon (Kongkeo): BMN",
+      "location": "Bảng Diseases and control measures, hàng Baculoviral Midgut Gland Necrosis.",
+      "supports": "Mô tả bệnh ở ấu trùng/hậu ấu trùng sớm, gan tụy trắng đục và bơi yếu.",
+      "limitation": "Không lấy ảnh tôm trưởng thành làm bằng chứng BMN; không áp dụng hướng dẫn hóa chất lịch sử như đơn thuốc.",
+      "kind": "Tài liệu bệnh học",
+      "content_reviewed": true,
+      "reviewed_on": "2026-11-30",
+      "review_method": "Đọc nội dung tại nguồn gốc và đối chiếu mục/trang; không suy từ HTTP 200.",
+      "confirms_uploaded_image": false,
+      "grants_training_rights": false
+    },
+    {
+      "id": "BMN_whiteleg",
+      "codes": [
+        "BMN"
+      ],
+      "species": [
+        "whiteleg"
+      ],
+      "url": "https://www.fao.org/fishery/docs/DOCUMENT/aquaculture/CulturedSpecies/file/en/en_whitelegshrimp.htm",
+      "title": "FAO 2009 · Penaeus vannamei (Briggs): BMN",
+      "location": "Bảng Diseases and control measures, hàng Baculoviral Midgut Gland Necrosis.",
+      "supports": "Mô tả bệnh ở ấu trùng/hậu ấu trùng sớm, gan tụy trắng đục và bơi yếu.",
+      "limitation": "Không lấy ảnh tôm trưởng thành làm bằng chứng BMN; không áp dụng hướng dẫn hóa chất lịch sử như đơn thuốc.",
+      "kind": "Tài liệu bệnh học",
+      "content_reviewed": true,
+      "reviewed_on": "2026-11-30",
+      "review_method": "Đọc nội dung tại nguồn gốc và đối chiếu mục/trang; không suy từ HTTP 200.",
+      "confirms_uploaded_image": false,
+      "grants_training_rights": false
+    },
+    {
+      "id": "SOFT",
+      "codes": [
+        "SOFT"
+      ],
+      "species": [
+        "tiger"
+      ],
+      "url": "https://repository.seafdec.org.ph/bitstream/handle/10862/1504/aem16.pdf?sequence=1#page=30",
+      "title": "SEAFDEC · Diseases of penaeid shrimps in the Philippines",
+      "location": "Chronic soft-shell syndrome, trang PDF 30",
+      "supports": "Vỏ mỏng, mềm kéo dài, có thể nhăn và sẫm. Phân biệt với vỏ mềm ngay sau khi lột.",
+      "limitation": "Cần biết thời điểm lột và thời gian vỏ mềm.",
+      "kind": "Tài liệu tham khảo",
+      "reviewed_on": "2026-12-25",
+      "content_reviewed": true,
+      "confirms_uploaded_image": false,
+      "grants_training_rights": false
+    },
+    {
+      "id": "EROSION",
+      "codes": [
+        "EROSION"
+      ],
+      "species": [
+        "tiger"
+      ],
+      "url": "https://repository.seafdec.org.ph/bitstream/handle/10862/1504/aem16.pdf?sequence=1#page=16",
+      "title": "SEAFDEC · Diseases of penaeid shrimps in the Philippines",
+      "location": "Shell disease, hình 3a–c",
+      "supports": "Tìm vết nâu đen, lõm hoặc ăn mòn ở vỏ, chân và chỗ bị thương.",
+      "limitation": "Vết sẫm trên vỏ chưa xác định được loại vi khuẩn.",
+      "kind": "Tài liệu tham khảo",
+      "reviewed_on": "2026-12-25",
+      "content_reviewed": true,
+      "confirms_uploaded_image": false,
+      "grants_training_rights": false
+    },
+    {
+      "id": "LUM",
+      "codes": [
+        "LUM"
+      ],
+      "species": [
+        "tiger"
+      ],
+      "url": "https://repository.seafdec.org.ph/bitstream/handle/10862/1510/aem16-2ndEd.pdf#page=24",
+      "title": "SEAFDEC · Diseases of penaeid shrimps, ấn bản 2",
+      "location": "Luminous bacterial disease (hatchery)",
+      "supports": "Ấu trùng nhiễm nặng có thể phát sáng xanh liên tục trong bóng tối.",
+      "limitation": "Ảnh chụp ban ngày không đánh giá được hiện tượng phát sáng.",
+      "kind": "Tài liệu tham khảo",
+      "reviewed_on": "2026-12-25",
+      "content_reviewed": true,
+      "confirms_uploaded_image": false,
+      "grants_training_rights": false
+    },
+    {
+      "id": "TPD",
+      "codes": [
+        "TPD"
+      ],
+      "species": [
+        "whiteleg"
+      ],
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12435696/",
+      "title": "Nghiên cứu TPD trên Penaeus vannamei · PMC12435696",
+      "location": "Hình 2C",
+      "supports": "Hậu ấu trùng có thân trong, gan tụy nhạt hoặc mất màu và đường tiêu hóa trống.",
+      "limitation": "Dấu hiệu trên hậu ấu trùng không dùng để suy diễn cho tôm lớn.",
+      "kind": "Tài liệu tham khảo",
+      "reviewed_on": "2026-12-25",
+      "content_reviewed": true,
+      "confirms_uploaded_image": false,
+      "grants_training_rights": false
+    },
+    {
+      "id": "VCMD",
+      "codes": [
+        "VCMD"
+      ],
+      "species": [
+        "whiteleg"
+      ],
+      "url": "https://enaca.org/enclosure/?id=1108#page=1",
+      "title": "NACA · Viral covert mortality disease",
+      "location": "Disease card, hình 1 và 2",
+      "supports": "Theo dõi tôm chết dưới đáy, chậm lớn và cơ bụng trắng đục ở một số con.",
+      "limitation": "Cơ trắng đục cũng có thể xuất hiện trong bệnh khác.",
+      "kind": "Tài liệu tham khảo",
+      "reviewed_on": "2026-12-25",
+      "content_reviewed": true,
+      "confirms_uploaded_image": false,
+      "grants_training_rights": false
+    },
+    {
+      "id": "FUS",
+      "codes": [
+        "FUS"
+      ],
+      "species": [
+        "tiger",
+        "whiteleg"
+      ],
+      "url": "https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B9780323954341000425",
+      "title": "Shrimp Fusarium disease · ScienceDirect",
+      "location": "Tóm tắt chương, các loài được ghi nhận",
+      "supports": "Mang sẫm đen là dấu hiệu cần đối chiếu với bệnh do nấm Fusarium.",
+      "limitation": "Đen mang có nhiều nguyên nhân. Không xác định nấm chỉ từ màu mang.",
+      "kind": "Tài liệu tham khảo",
+      "reviewed_on": "2026-12-25",
+      "content_reviewed": true,
+      "confirms_uploaded_image": false,
+      "grants_training_rights": false
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "run_id": "phat_hanh_da_kiem_chung_2026-11-29",
+  "name": "Chính thức · 3 bộ độc lập × 5 mô hình",
+  "datasets": [
+    "tiger_shrimp_bd",
+    "whiteleg_external",
+    "shrimp_web_curated"
+  ],
+  "probe_run_id": "dinov2_2026-11-24",
+  "selection": "D1 validation, D2 reviewed EfficientNet-B0, D3 enhanced DINOv2. Reused research tests.",
+  "dataset_overrides": {
+    "shrimp_web_curated": {
+      "probe_run_id": "d3_tang_cuong_2026-11-25",
+      "default_model": "dinov2_linear_probe",
+      "head_sha256": "ed904a6b7b765cb6e2d0761872fa866c86c92671d024d73863cf52c37e53cce2",
+      "reason_vi": "D3 dùng DINOv2 tăng cường ngày 25/11. Cấu hình chọn bằng đánh giá chéo theo nhóm trong tập train. Bản demo được duyệt sau khi xem test nghiên cứu dùng lại; chưa phải đánh giá độc lập trên ảnh nguồn mới.",
+      "test_reused": true,
+      "clinical_validation": false
+    },
+    "whiteleg_external": {
+      "cnn_run_dir": "d2_doi_chung_2026-12-01/ra_soat/cnn",
+      "default_model": "efficientnet_b0",
+      "checkpoint_sha256": "1b6cd738960318744346d306270a132be4794a2c12d4e0436a977720f6bad312",
+      "reason_vi": "D2 đã rà soát · 140 ảnh train, 31 validation, 30 test. Cả 5 mô hình dùng cùng dữ liệu. Mặc định EfficientNet-B0 đạt 26/30 trên tập test đã dùng lại.",
+      "test_reused": true,
+      "clinical_validation": false,
+      "probe_run_id": "d2_doi_chung_2026-12-01/ra_soat/dinov2",
+      "all_models": true
+    }
+  },
+  "clinical_validation": false,
+  "input_policy": "rgb_foreground_mask_v1",
+  "verification_file": "experiments\\phat_hanh_da_kiem_chung_2026-11-29\\KIỂM CHỨNG PHÁT HÀNH.json",
+  "lesion_segmentation_trained": false,
+  "models": [
+    "resnet18",
+    "efficientnet_b0",
+    "densenet121",
+    "vgg16_bn",
+    "dinov2_linear_probe"
+  ],
+  "protocol": "3x5"
+}

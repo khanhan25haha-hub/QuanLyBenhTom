@@ -1,0 +1,12 @@
+source_url,label_original,label_canonical
+https://universe.roboflow.com/pyopyo/shrimple-image-segmentation,Normal,Normal
+https://universe.roboflow.com/pyopyo/shrimple-image-segmentation,BlackGill,BlackGill
+https://universe.roboflow.com/pyopyo/shrimple-image-segmentation,Vibriosis,Vibriosis
+https://universe.roboflow.com/pyopyo/shrimple-image-segmentation,WSSV,WSSV
+https://universe.roboflow.com/farheen-syed/shrimp-disease-mtaee,black-spots,black-spots
+https://universe.roboflow.com/farheen-syed/shrimp-disease-mtaee,blackgill,BlackGill
+https://universe.roboflow.com/farheen-syed/shrimp-disease-mtaee,wssv,WSSV
+https://universe.roboflow.com/tes-rcphs/deteksi-penyakit-udang-vanname,Udang Tidak Sehat Terkena Penyakit Infectious Myonecrosis Virus (IMNV),IMNV
+https://universe.roboflow.com/tes-rcphs/deteksi-penyakit-udang-vanname,Udang Tidak Sehat Terkena Penyakit Tsv (Taura Syndrome Virus),TSV
+https://universe.roboflow.com/tes-rcphs/deteksi-penyakit-udang-vanname,Udang Tidak Sehat Terkena Penyakit Wssv (White Spot Syndrome Virus),WSSV
+https://universe.roboflow.com/tes-rcphs/deteksi-penyakit-udang-vanname,Udang Vanamei Sehat,Healthy

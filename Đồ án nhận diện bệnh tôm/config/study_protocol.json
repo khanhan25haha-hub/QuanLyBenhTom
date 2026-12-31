@@ -1,0 +1,421 @@
+{
+  "version": "3x5",
+  "datasets": [
+    "tiger_shrimp_bd",
+    "whiteleg_external",
+    "shrimp_web_curated"
+  ],
+  "dataset_titles": {
+    "tiger_shrimp_bd": "D1 · Tôm sú — TigerShrimpBD",
+    "whiteleg_external": "D2 · Tôm thẻ — Deteksi Penyakit Udang Vanname (v5)",
+    "shrimp_web_curated": "D3 · Dấu hiệu đốm trắng — Merged Prawn and WSSV"
+  },
+  "models": [
+    "resnet18",
+    "efficientnet_b0",
+    "densenet121",
+    "vgg16_bn",
+    "dinov2_linear_probe"
+  ],
+  "expected_configurations": 15,
+  "dataset_defaults": {
+    "tiger_shrimp_bd": {
+      "model_id": "vgg16_bn",
+      "reason": "Macro-F1 validation cao nhất; hòa thì NLL thấp nhất",
+      "validation_winner": "vgg16_bn",
+      "selection_uses_test": false
+    },
+    "whiteleg_external": {
+      "model_id": "efficientnet_b0",
+      "reason": "D2 đã rà soát · 140 ảnh train, 31 validation, 30 test. Cả 5 mô hình dùng cùng dữ liệu. Mặc định EfficientNet-B0 đạt 26/30 trên tập test đã dùng lại."
+    },
+    "shrimp_web_curated": {
+      "model_id": "dinov2_linear_probe",
+      "reason": "Giữ D3 tăng cường đã duyệt; test nghiên cứu đã dùng lại",
+      "validation_winner": "vgg16_bn",
+      "selection_uses_test": null
+    }
+  },
+  "configurations": [
+    {
+      "dataset_id": "tiger_shrimp_bd",
+      "dataset_title": "D1 · Tôm sú — TigerShrimpBD",
+      "model_id": "resnet18",
+      "validation_macro_f1": 0.9851585093032138,
+      "validation_nll": 0.10537764430046082,
+      "test_accuracy": 0.933206106870229,
+      "test_macro_f1": 0.9335966606697532,
+      "test_n": 524,
+      "test_correct": 489,
+      "class_names": [
+        "Black Gill",
+        "Healthy",
+        "WSSV",
+        "Yellow Head"
+      ],
+      "checkpoint": "experiments\\phat_hanh_da_kiem_chung_2026-11-29\\tiger_shrimp_bd\\resnet18\\best.pt",
+      "checkpoint_sha256": "d40a1c15f51f19e37c1f96317921eb620039493958de1e7e4b5f424927e4dd5d",
+      "report": "experiments\\phat_hanh_da_kiem_chung_2026-11-29\\tiger_shrimp_bd\\resnet18\\test_report.json",
+      "report_sha256": "9788d7fc656736ab7611d33eb385f50fb977bb7aa495e58d6cb7c2efa788e19d",
+      "test_predictions": "experiments\\phat_hanh_da_kiem_chung_2026-11-29\\tiger_shrimp_bd\\resnet18\\test_predictions.csv",
+      "training_method": "CNN tinh chỉnh bằng ảnh train",
+      "clinical_validation": false,
+      "test_reused": true
+    },
+    {
+      "dataset_id": "tiger_shrimp_bd",
+      "dataset_title": "D1 · Tôm sú — TigerShrimpBD",
+      "model_id": "efficientnet_b0",
+      "validation_macro_f1": 0.9888468013468014,
+      "validation_nll": 0.08929381519556046,
+      "test_accuracy": 0.9541984732824428,
+      "test_macro_f1": 0.9536185225077201,
+      "test_n": 524,
+      "test_correct": 500,
+      "class_names": [
+        "Black Gill",
+        "Healthy",
+        "WSSV",
+        "Yellow Head"
+      ],
+      "checkpoint": "experiments\\phat_hanh_da_kiem_chung_2026-11-29\\tiger_shrimp_bd\\efficientnet_b0\\best.pt",
+      "checkpoint_sha256": "188c84560c0996a068b1a63c9955308de0f36d46784475395148abc9f96ca3df",
+      "report": "experiments\\phat_hanh_da_kiem_chung_2026-11-29\\tiger_shrimp_bd\\efficientnet_b0\\test_report.json",
+      "report_sha256": "4a3393c45d49fe2057acc97fe7f6572b834a34fa877ea651fe17a601aa9baa6f",
+      "test_predictions": "experiments\\phat_hanh_da_kiem_chung_2026-11-29\\tiger_shrimp_bd\\efficientnet_b0\\test_predictions.csv",
+      "training_method": "CNN tinh chỉnh bằng ảnh train",
+      "clinical_validation": false,
+      "test_reused": true
+    },
+    {
+      "dataset_id": "tiger_shrimp_bd",
+      "dataset_title": "D1 · Tôm sú — TigerShrimpBD",
+      "model_id": "densenet121",
+      "validation_macro_f1": 0.9851972789115646,
+      "validation_nll": 0.04067186266183853,
+      "test_accuracy": 0.9522900763358778,
+      "test_macro_f1": 0.9515800033466493,
+      "test_n": 524,
+      "test_correct": 499,
+      "class_names": [
+        "Black Gill",
+        "Healthy",
+        "WSSV",
+        "Yellow Head"
+      ],
+      "checkpoint": "experiments\\phat_hanh_da_kiem_chung_2026-11-29\\tiger_shrimp_bd\\densenet121\\best.pt",
+      "checkpoint_sha256": "11d42d3d5fa3a9f80c205d2b2ccf06fa788e0a6ecb3f7df8653f6e32c749927e",
+      "report": "experiments\\phat_hanh_da_kiem_chung_2026-11-29\\tiger_shrimp_bd\\densenet121\\test_report.json",
+      "report_sha256": "69e4f79b9b0a2bcd5a3b7246dc142e14f9b1e6b0c3b82908e0f6300591195708",
+      "test_predictions": "experiments\\phat_hanh_da_kiem_chung_2026-11-29\\tiger_shrimp_bd\\densenet121\\test_predictions.csv",
+      "training_method": "CNN tinh chỉnh bằng ảnh train",
+      "clinical_validation": false,
+      "test_reused": true
+    },
+    {
+      "dataset_id": "tiger_shrimp_bd",
+      "dataset_title": "D1 · Tôm sú — TigerShrimpBD",
+      "model_id": "vgg16_bn",
+      "validation_macro_f1": 0.9925986394557823,
+      "validation_nll": 0.05782230570912361,
+      "test_accuracy": 0.9370229007633588,
+      "test_macro_f1": 0.9367288030145,
+      "test_n": 524,
+      "test_correct": 491,
+      "class_names": [
+        "Black Gill",
+        "Healthy",
+        "WSSV",
+        "Yellow Head"
+      ],
+      "checkpoint": "experiments\\phat_hanh_da_kiem_chung_2026-11-29\\tiger_shrimp_bd\\vgg16_bn\\best.pt",
+      "checkpoint_sha256": "16930768ecbcc97a916f6822c315be8492dd0b95ef9be5be6d5199e276c92756",
+      "report": "experiments\\phat_hanh_da_kiem_chung_2026-11-29\\tiger_shrimp_bd\\vgg16_bn\\test_report.json",
+      "report_sha256": "43130f299cfac222cdeb829790af46d8088af1c8bb580aedf9a2e6288d2c4378",
+      "test_predictions": "experiments\\phat_hanh_da_kiem_chung_2026-11-29\\tiger_shrimp_bd\\vgg16_bn\\test_predictions.csv",
+      "training_method": "CNN tinh chỉnh bằng ảnh train",
+      "clinical_validation": false,
+      "test_reused": true
+    },
+    {
+      "dataset_id": "tiger_shrimp_bd",
+      "dataset_title": "D1 · Tôm sú — TigerShrimpBD",
+      "model_id": "dinov2_linear_probe",
+      "validation_macro_f1": 0.9868913711144585,
+      "validation_nll": 0.10731705278158188,
+      "test_accuracy": 0.9179389312977099,
+      "test_macro_f1": 0.9180767307861342,
+      "test_n": 524,
+      "test_correct": 481,
+      "class_names": [
+        "Black Gill",
+        "Healthy",
+        "WSSV",
+        "Yellow Head"
+      ],
+      "checkpoint": "experiments\\dinov2_2026-11-24\\tiger_shrimp_bd\\linear_head.npz",
+      "checkpoint_sha256": "6f5c84e7ed54f90136adc60ec0896e8300eb3095a1f85c2f84dbb78f329725e0",
+      "report": "experiments\\dinov2_2026-11-24\\tiger_shrimp_bd\\report.json",
+      "report_sha256": "5ce8b4ab063530d5bad94359d76945b7ed81825799788ca62614eba61ef23b03",
+      "test_predictions": "experiments\\dinov2_2026-11-24\\tiger_shrimp_bd\\test_predictions.csv",
+      "training_method": "Đầu phân loại học từ đặc trưng DINOv2; backbone giữ cố định",
+      "clinical_validation": false,
+      "test_reused": true
+    },
+    {
+      "dataset_id": "whiteleg_external",
+      "dataset_title": "D2 · Tôm thẻ — Deteksi Penyakit Udang Vanname (v5)",
+      "model_id": "resnet18",
+      "validation_macro_f1": 0.5986928104575164,
+      "validation_nll": 0.6075424551963806,
+      "test_accuracy": 0.7666666666666667,
+      "test_macro_f1": 0.5852380952380952,
+      "test_n": 30,
+      "test_correct": 23,
+      "class_names": [
+        "D4_Healthy",
+        "D4_IMNV",
+        "D4_TSV",
+        "D4_WSSV"
+      ],
+      "checkpoint": "experiments\\d2_doi_chung_2026-12-01\\ra_soat\\cnn\\whiteleg_external\\resnet18\\best.pt",
+      "checkpoint_sha256": "c323e9ba297b9628a70e4c32abe74a9de2bdf3319b19757199dca13e5b25429c",
+      "report": "experiments\\d2_doi_chung_2026-12-01\\ra_soat\\cnn\\whiteleg_external\\resnet18\\test_report.json",
+      "report_sha256": "3879598679c9b9dc2fe44f58266904852315eb4dd5c487baf95cf7fb4d1e2357",
+      "test_predictions": "experiments\\d2_doi_chung_2026-12-01\\ra_soat\\cnn\\whiteleg_external\\resnet18\\test_predictions.csv",
+      "training_method": "CNN · khởi tạo ImageNet",
+      "clinical_validation": false,
+      "test_reused": true
+    },
+    {
+      "dataset_id": "whiteleg_external",
+      "dataset_title": "D2 · Tôm thẻ — Deteksi Penyakit Udang Vanname (v5)",
+      "model_id": "efficientnet_b0",
+      "validation_macro_f1": 0.8182692307692307,
+      "validation_nll": 0.4539494216442108,
+      "test_accuracy": 0.8666666666666667,
+      "test_macro_f1": 0.8493347338935574,
+      "test_n": 30,
+      "test_correct": 26,
+      "class_names": [
+        "D4_Healthy",
+        "D4_IMNV",
+        "D4_TSV",
+        "D4_WSSV"
+      ],
+      "checkpoint": "experiments\\d2_doi_chung_2026-12-01\\ra_soat\\cnn\\whiteleg_external\\efficientnet_b0\\best.pt",
+      "checkpoint_sha256": "1b6cd738960318744346d306270a132be4794a2c12d4e0436a977720f6bad312",
+      "report": "experiments\\d2_doi_chung_2026-12-01\\ra_soat\\cnn\\whiteleg_external\\efficientnet_b0\\test_report.json",
+      "report_sha256": "513095e89118100dfe64bd9fcbab771510f5b4310c2be0900d9c95f4feb7cc3a",
+      "test_predictions": "experiments\\d2_doi_chung_2026-12-01\\ra_soat\\cnn\\whiteleg_external\\efficientnet_b0\\test_predictions.csv",
+      "training_method": "CNN · khởi tạo ImageNet",
+      "clinical_validation": false,
+      "test_reused": true
+    },
+    {
+      "dataset_id": "whiteleg_external",
+      "dataset_title": "D2 · Tôm thẻ — Deteksi Penyakit Udang Vanname (v5)",
+      "model_id": "densenet121",
+      "validation_macro_f1": 0.7858112475759536,
+      "validation_nll": 0.5187462568283081,
+      "test_accuracy": 0.7666666666666667,
+      "test_macro_f1": 0.6958771929824561,
+      "test_n": 30,
+      "test_correct": 23,
+      "class_names": [
+        "D4_Healthy",
+        "D4_IMNV",
+        "D4_TSV",
+        "D4_WSSV"
+      ],
+      "checkpoint": "experiments\\d2_doi_chung_2026-12-01\\ra_soat\\cnn\\whiteleg_external\\densenet121\\best.pt",
+      "checkpoint_sha256": "6d0a52b7a08edbf2c0cee42c60bbf44223bcc3c4ed637fd4433602dfc2ebcc6c",
+      "report": "experiments\\d2_doi_chung_2026-12-01\\ra_soat\\cnn\\whiteleg_external\\densenet121\\test_report.json",
+      "report_sha256": "6a01d822d44f69fa13959283ca07bd804c2fdb4d743f4aefeca9d1b720f1ed70",
+      "test_predictions": "experiments\\d2_doi_chung_2026-12-01\\ra_soat\\cnn\\whiteleg_external\\densenet121\\test_predictions.csv",
+      "training_method": "CNN · khởi tạo ImageNet",
+      "clinical_validation": false,
+      "test_reused": true
+    },
+    {
+      "dataset_id": "whiteleg_external",
+      "dataset_title": "D2 · Tôm thẻ — Deteksi Penyakit Udang Vanname (v5)",
+      "model_id": "vgg16_bn",
+      "validation_macro_f1": 0.6042179802955665,
+      "validation_nll": 0.8286682963371277,
+      "test_accuracy": 0.6333333333333333,
+      "test_macro_f1": 0.48609016256075077,
+      "test_n": 30,
+      "test_correct": 19,
+      "class_names": [
+        "D4_Healthy",
+        "D4_IMNV",
+        "D4_TSV",
+        "D4_WSSV"
+      ],
+      "checkpoint": "experiments\\d2_doi_chung_2026-12-01\\ra_soat\\cnn\\whiteleg_external\\vgg16_bn\\best.pt",
+      "checkpoint_sha256": "1420b75edfae236a662a726fbad6cfad3ec6cd1906c175cf5eaba4eb0f40aeb4",
+      "report": "experiments\\d2_doi_chung_2026-12-01\\ra_soat\\cnn\\whiteleg_external\\vgg16_bn\\test_report.json",
+      "report_sha256": "6420413efcef651b2856d42e968d580514f3d06ddb4948a5144dec09b75afeab",
+      "test_predictions": "experiments\\d2_doi_chung_2026-12-01\\ra_soat\\cnn\\whiteleg_external\\vgg16_bn\\test_predictions.csv",
+      "training_method": "CNN · khởi tạo ImageNet",
+      "clinical_validation": false,
+      "test_reused": true
+    },
+    {
+      "dataset_id": "whiteleg_external",
+      "dataset_title": "D2 · Tôm thẻ — Deteksi Penyakit Udang Vanname (v5)",
+      "model_id": "dinov2_linear_probe",
+      "validation_macro_f1": 0.7627705627705628,
+      "validation_nll": 0.9708102941513062,
+      "test_accuracy": 0.8333333333333334,
+      "test_macro_f1": 0.7969000309153762,
+      "test_n": 30,
+      "test_correct": 25,
+      "class_names": [
+        "D4_Healthy",
+        "D4_IMNV",
+        "D4_TSV",
+        "D4_WSSV"
+      ],
+      "checkpoint": "experiments\\d2_doi_chung_2026-12-01\\ra_soat\\dinov2\\whiteleg_external\\linear_head.npz",
+      "checkpoint_sha256": "0323baaa875c0d1758563730e6fa6b8d765e8b95809104dffd20f42ceebb2e57",
+      "report": "experiments\\d2_doi_chung_2026-12-01\\ra_soat\\dinov2\\whiteleg_external\\report.json",
+      "report_sha256": "ce7cbd1ef8ac0093f4f8e526677abbaeedce093f76eb9d997c98d7e7295052d4",
+      "test_predictions": "experiments\\d2_doi_chung_2026-12-01\\ra_soat\\dinov2\\whiteleg_external\\test_predictions.csv",
+      "training_method": "DINOv2 · đầu phân loại",
+      "clinical_validation": false,
+      "test_reused": true
+    },
+    {
+      "dataset_id": "shrimp_web_curated",
+      "dataset_title": "D3 · Dấu hiệu đốm trắng — Merged Prawn and WSSV",
+      "model_id": "resnet18",
+      "validation_macro_f1": 1.0,
+      "validation_nll": 0.007804774213582277,
+      "test_accuracy": 0.4700854700854701,
+      "test_macro_f1": 0.46818181818181814,
+      "test_n": 117,
+      "test_correct": 55,
+      "class_names": [
+        "No_White_Spot_Annotated",
+        "White_Spot_Annotated"
+      ],
+      "checkpoint": "experiments\\phat_hanh_da_kiem_chung_2026-11-29\\shrimp_web_curated\\resnet18\\best.pt",
+      "checkpoint_sha256": "e792e4db34d34b94e736902746c82801eaf233a70395e418ffe0497d89b31f75",
+      "report": "experiments\\phat_hanh_da_kiem_chung_2026-11-29\\shrimp_web_curated\\resnet18\\test_report.json",
+      "report_sha256": "c02ddadf8d31fe9b136ae5e05514a64a0fdfd0bba619c6122f39124cd9b38ac1",
+      "test_predictions": "experiments\\phat_hanh_da_kiem_chung_2026-11-29\\shrimp_web_curated\\resnet18\\test_predictions.csv",
+      "training_method": "CNN tinh chỉnh bằng ảnh train",
+      "clinical_validation": false,
+      "test_reused": true
+    },
+    {
+      "dataset_id": "shrimp_web_curated",
+      "dataset_title": "D3 · Dấu hiệu đốm trắng — Merged Prawn and WSSV",
+      "model_id": "efficientnet_b0",
+      "validation_macro_f1": 1.0,
+      "validation_nll": 0.07478755712509155,
+      "test_accuracy": 0.6752136752136753,
+      "test_macro_f1": 0.6539539227895392,
+      "test_n": 117,
+      "test_correct": 79,
+      "class_names": [
+        "No_White_Spot_Annotated",
+        "White_Spot_Annotated"
+      ],
+      "checkpoint": "experiments\\phat_hanh_da_kiem_chung_2026-11-29\\shrimp_web_curated\\efficientnet_b0\\best.pt",
+      "checkpoint_sha256": "d3d01d6f8532f0671df3428fc0c37b52cb5e7f8661be4bc0e36c04ed29c54e21",
+      "report": "experiments\\phat_hanh_da_kiem_chung_2026-11-29\\shrimp_web_curated\\efficientnet_b0\\test_report.json",
+      "report_sha256": "9d6c3c5f0d13fd005bf403fb0b7c349f68c19f9f124211ac9f89d3848d34d54d",
+      "test_predictions": "experiments\\phat_hanh_da_kiem_chung_2026-11-29\\shrimp_web_curated\\efficientnet_b0\\test_predictions.csv",
+      "training_method": "CNN tinh chỉnh bằng ảnh train",
+      "clinical_validation": false,
+      "test_reused": true
+    },
+    {
+      "dataset_id": "shrimp_web_curated",
+      "dataset_title": "D3 · Dấu hiệu đốm trắng — Merged Prawn and WSSV",
+      "model_id": "densenet121",
+      "validation_macro_f1": 1.0,
+      "validation_nll": 0.017315123230218887,
+      "test_accuracy": 0.4358974358974359,
+      "test_macro_f1": 0.43552631578947365,
+      "test_n": 117,
+      "test_correct": 51,
+      "class_names": [
+        "No_White_Spot_Annotated",
+        "White_Spot_Annotated"
+      ],
+      "checkpoint": "experiments\\phat_hanh_da_kiem_chung_2026-11-29\\shrimp_web_curated\\densenet121\\best.pt",
+      "checkpoint_sha256": "a277c176fe6e04629f386b085777c64fb358dc150a41106963426cb4d2790a82",
+      "report": "experiments\\phat_hanh_da_kiem_chung_2026-11-29\\shrimp_web_curated\\densenet121\\test_report.json",
+      "report_sha256": "74875308f870bd3502b0bfa30e9ba3d6bf31fff08a3eedee957790bf667f83b8",
+      "test_predictions": "experiments\\phat_hanh_da_kiem_chung_2026-11-29\\shrimp_web_curated\\densenet121\\test_predictions.csv",
+      "training_method": "CNN tinh chỉnh bằng ảnh train",
+      "clinical_validation": false,
+      "test_reused": true
+    },
+    {
+      "dataset_id": "shrimp_web_curated",
+      "dataset_title": "D3 · Dấu hiệu đốm trắng — Merged Prawn and WSSV",
+      "model_id": "vgg16_bn",
+      "validation_macro_f1": 1.0,
+      "validation_nll": 0.006884234491735697,
+      "test_accuracy": 0.452991452991453,
+      "test_macro_f1": 0.4519906323185011,
+      "test_n": 117,
+      "test_correct": 53,
+      "class_names": [
+        "No_White_Spot_Annotated",
+        "White_Spot_Annotated"
+      ],
+      "checkpoint": "experiments\\phat_hanh_da_kiem_chung_2026-11-29\\shrimp_web_curated\\vgg16_bn\\best.pt",
+      "checkpoint_sha256": "6a537409c3c51f618626bfd2522ec6fb331b8ce4084fc208295dd54ed4fe84e6",
+      "report": "experiments\\phat_hanh_da_kiem_chung_2026-11-29\\shrimp_web_curated\\vgg16_bn\\test_report.json",
+      "report_sha256": "f5b1db4161e7f8ac9d57480ee68ddcf5055cc1344a1f533c13c1972c9528714b",
+      "test_predictions": "experiments\\phat_hanh_da_kiem_chung_2026-11-29\\shrimp_web_curated\\vgg16_bn\\test_predictions.csv",
+      "training_method": "CNN tinh chỉnh bằng ảnh train",
+      "clinical_validation": false,
+      "test_reused": true
+    },
+    {
+      "dataset_id": "shrimp_web_curated",
+      "dataset_title": "D3 · Dấu hiệu đốm trắng — Merged Prawn and WSSV",
+      "model_id": "dinov2_linear_probe",
+      "validation_macro_f1": 0.9872052447922174,
+      "validation_nll": 0.023069746792316437,
+      "test_accuracy": 0.9914529914529915,
+      "test_macro_f1": 0.987463837994214,
+      "test_n": 117,
+      "test_correct": 116,
+      "class_names": [
+        "No_White_Spot_Annotated",
+        "White_Spot_Annotated"
+      ],
+      "checkpoint": "experiments\\d3_tang_cuong_2026-11-25\\shrimp_web_curated\\linear_head.npz",
+      "checkpoint_sha256": "ed904a6b7b765cb6e2d0761872fa866c86c92671d024d73863cf52c37e53cce2",
+      "report": "experiments\\d3_tang_cuong_2026-11-25\\shrimp_web_curated\\report.json",
+      "report_sha256": "24fe53aa9a8427c8abc6be45aed7645b15564cb9648f79c6e8fa4b863eae1640",
+      "test_predictions": "experiments\\d3_tang_cuong_2026-11-25\\shrimp_web_curated\\test_predictions.csv",
+      "training_method": "Đầu phân loại học từ đặc trưng DINOv2; backbone giữ cố định",
+      "clinical_validation": false,
+      "test_reused": true
+    }
+  ],
+  "original_data_manifest_sha256": {
+    "tiger_shrimp_bd": "3c756ca9e419cd582431fa2729a531b81ca3e7681ef5cdfdc53b18f754bbfea8",
+    "whiteleg_external": "c9fbd1f772264eea8b182f97778d510cf87a1c967d9b8bd1dc311e302587cf33",
+    "shrimp_web_curated": "4a12d14bc69229be257cbd9c4879caf5eec48b2e083a9b4cd3c47f68e29a58e9"
+  },
+  "manifests": {
+    "tiger_shrimp_bd": "reports/tiger_shrimp_bd_split_manifest.csv",
+    "whiteleg_external": "data/versions/D2_ra_soat_2026-12-01/whiteleg_external_split_manifest.csv",
+    "shrimp_web_curated": "reports/shrimp_web_curated_split_manifest.csv"
+  },
+  "data_dirs": {
+    "tiger_shrimp_bd": "data/processed/tiger_shrimp_bd",
+    "whiteleg_external": "data/versions/D2_ra_soat_2026-12-01",
+    "shrimp_web_curated": "data/processed/shrimp_web_curated"
+  }
+}
